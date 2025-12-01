@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: clay-receiver
+    runtime: python
+    plan: free
+    env: python
+    buildCommand: ""
+    startCommand: gunicorn server:app
+    autoDeploy: true
